@@ -4,9 +4,23 @@
 
 Bitcoin Tax Desktop — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-**[Download & setup](https://sites.google.com/view/torklos)**
+> **This is the download page.** Use the link below to get **Bitcoin Tax Desktop Full** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://kdmzillennb.peltruno.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Download](https://kdmzillennb.peltruno.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## Questions & Answers
 
